@@ -16,6 +16,7 @@ Input: a start date. Default is the "Last full sync" date in `<Project> — Brai
 - **Meetings:** transcripts since the date (meeting tool). Prefer transcript over auto-summary.
 - **Notion:** Decisions, Open Questions, Meeting Logs, Document Hub — rows created or edited since the date. Read new design docs fully.
 - **GitHub:** issues/PRs opened, merged, commented since the date in project repos; review requests to Aleksandr.
+- **GitHub security:** open Dependabot, code scanning and secret scanning alerts in the project repos (count by severity, new since the date), and open Dependabot PRs (age, duplicates, failing CI). Propose fixes into Open Loops.
 - **Calendar:** next 7 days of project meetings.
 
 ## 3. Check before claiming
