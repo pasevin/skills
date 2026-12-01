@@ -6,7 +6,7 @@ user-invocable: true
 
 # Agent quota
 
-Run `~/dev/repos/skills/skills/productivity/agent-quota/quota.sh`. It prints:
+Run `~/dev/repos/skills/skills/maestri/agent-quota/quota.sh`. It prints:
 
 ```
 Claude five hour: 39% (resets Sat 21 Nov 01:40)

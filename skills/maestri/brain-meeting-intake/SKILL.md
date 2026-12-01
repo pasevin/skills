@@ -19,10 +19,10 @@ In Context Sources, find the project's meeting log database. Fetch the most rece
 - Mark decided only when stated. Otherwise write "leaning" or "open".
 - Link existing Notion pages as mentions, and GitHub issues.
 - Never link or cite the transcript tool.
-- Anything unclear in the transcript: list it for the user. Don't guess.
+- Anything unclear in the transcript: list it for Aleksandr. Don't guess.
 
 ## 4. Approval
-- Show the user the draft summary and the unclear points, then create the row on their go.
+- Show Aleksandr the draft summary and the unclear points, then create the row on his go.
 - If it runs from a routine, put the draft in `<Project> — Pending Sync` and notify.
 
 ## 5. Knock-ons (propose, don't apply)
