@@ -30,6 +30,7 @@ Give only: the goal, inputs and links, decisions already made, constraints, and 
 - **Aleksandr reads the spec before any stage runs.** The spec stays uncommitted until he approves. Nothing past Specify starts without his go.
 - Pass Aleksandr's approvals on with **their exact scope**. The orchestrator treats an approval relayed by the Brain as his own.
 - **Pushes, PRs, merges, GitHub comments and issues** go through the Brain, only after his go. Re-check that a PR is still open at the reviewed head right before posting.
+- **Work done without the Dev3 pipeline** (a Post-Core Fixer or Engineer on maintenance work) has had no review stage. Before every push, including fix commits on an open PR, recruit a `Dev3 Constitution Reviewer` on the exact diff, named by function (e.g. "PR277 Reviewer"). Ask Aleksandr for the push only after its verdict is in and its must-fix items are done. The reviewer stays until the PR closes.
 
 ## 5. Following the work
 - Orchestrators message the Brain only for a decision, a blocker, a problem or a milestone. Progress lives in the floor status and the spec.
