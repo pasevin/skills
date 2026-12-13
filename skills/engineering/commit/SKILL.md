@@ -9,7 +9,7 @@ Guides committing changes following each project's Conventional Commits standard
 
 ## Critical Requirements
 
-1. **Never commit directly to `main`** - Always check the current branch first. If on `main`, create a new branch before committing.
+1. **In work repos, never commit directly to `main`** - Check the current branch first. If on `main`, create a new branch before committing. Personal repos (owner `pasevin`) may commit on `main`.
 2. **Always run commits outside sandbox** - Use `required_permissions: ["all"]` for GPG signing and pre-commit hooks.
 3. **Never use `--no-gpg-sign`** - All commits must be GPG-signed.
 4. **Never use `--no-verify`** - Pre-commit hooks must always run.

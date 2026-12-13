@@ -1,0 +1,26 @@
+{
+  "skill_name": "cluely",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I want a bash script that pulls all my Cluely sessions from the last 7 days and saves each one as a JSON file named by session ID. Put them in ~/meeting-transcripts/",
+      "expected_output": "A working bash script that uses cluely CLI to list sessions from the last 7 days with JSON output, iterates over session IDs, fetches each session with --json, saves to ~/meeting-transcripts/<session-id>.json, and includes an auth check.",
+      "files": [],
+      "expectations": []
+    },
+    {
+      "id": 2,
+      "prompt": "Help me set up something that automatically tags a Cluely session when it ends. If 'design' is in the session title, add tag ID 'tag-abc123'. I want this to keep running in the background.",
+      "expected_output": "A daemon setup using 'cluely daemon start' with an --exec script that checks CLUELY_SESSION_TITLE for 'design' and runs 'cluely sessions tag $CLUELY_SESSION_ID tag-abc123' conditionally.",
+      "files": [],
+      "expectations": []
+    },
+    {
+      "id": 3,
+      "prompt": "Write me a bash script that prints a weekly summary of my Cluely sessions — total count, titles of finished sessions, and which ones are tagged.",
+      "expected_output": "A bash script that uses cluely sessions list --since 7d --json, pipes through jq to count sessions, filter finished ones by --state finished, and show tagged sessions.",
+      "files": [],
+      "expectations": []
+    }
+  ]
+}
