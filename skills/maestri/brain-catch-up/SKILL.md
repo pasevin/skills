@@ -24,7 +24,7 @@ Every "decided" needs a quote or a Decisions row. Otherwise it's "leaning" or "o
 
 ## 4. Output
 - **Manual run:** answer in chat. Sections, only if non-empty: Needs you (what · by when · link) · Decisions · Open questions · What changed · Team · Stuck. Short lines, real links.
-- **Routine run:** write proposals into `<Project> — Pending Sync` as a list. Mark each line with its target: `[Open Loops +]`, `[Open Loops −]`, `[Top 3]`, `[Timeline]`, `[Context Sources]`, `[Notion]`, `[GitHub]`. Then `maestri notify "Brain sync: N proposals waiting"`. If there's nothing, notify nothing and leave the note as it is.
+- **Routine run:** write proposals into `<Project> — Pending Sync` as a list. Mark each line with its target: `[Open Loops +]`, `[Open Loops −]`, `[Top 3]`, `[Timeline]`, `[Context Sources]`, `[Notion]`, `[GitHub]`. Anything that went wrong (a source unreachable, a lost login, a step skipped) goes first, as `[Problem]` lines under `## Problems`: what broke, what was skipped, what's needed. Never work around it silently; sweep the rest. Then `maestri notify "Brain sync: N problems, M proposals"` (leave out a zero part). If there's nothing at all, notify nothing and leave the note as it is.
 
 ## 5. On approval
 Apply only what Aleksandr approves. Then: update the Brain Index "Last full sync", refresh Top 3, add Timeline lines, and clear Pending Sync.
